@@ -643,7 +643,15 @@ export default function BlogPage() {
           >
             winter wedding guide
           </Link>{" "}
-          covers heaters and fog plans.
+          covers heaters and fog plans. For a Garhwali or Kumaoni family, see
+          our{" "}
+          <Link
+            href="/blogs/pahadi-wedding-farmhouse-delhi-ncr"
+            className={linkClass}
+          >
+            Pahadi wedding at a farmhouse guide
+          </Link>
+          .
         </p>
       </article>
 
