@@ -725,7 +725,15 @@ export default function Page() {
           NH-9. Pick the area by where guests live, compare the full total
           rather than the starting per-plate rate, arrange a Haryana liquor
           permit rather than a Delhi P-10, end outdoor music by 10 PM, and
-          plan the metro, cabs and fog for winter nights.
+          plan the metro, cabs and fog for winter nights. Planning a full
+          family wedding here? Our{" "}
+          <Link
+            href="/blogs/haryanvi-wedding-farmhouse-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            Haryanvi wedding at a farmhouse guide
+          </Link>{" "}
+          maps the bann, bhaat, baraat and pheras to farmhouse days.
         </p>
       </article>
 

@@ -221,6 +221,10 @@ export default function Page() {
           the mayra sits among the other functions, see our{" "}
           <Link href="/blogs/marwari-wedding-farmhouse-delhi-ncr" className={link}>
             Marwari wedding at a farmhouse guide
+          </Link>{" "}
+          or, for Haryana families, our{" "}
+          <Link href="/blogs/haryanvi-wedding-farmhouse-delhi-ncr" className={link}>
+            Haryanvi wedding at a farmhouse guide
           </Link>
           .
         </p>
