@@ -492,7 +492,14 @@ export default function Page() {
           A school farewell off campus needs permission first and fun second.
           Most Class 12 students are under 18, so the school, the parents and
           the venue all need to agree on the plan before any money is
-          collected.
+          collected. The same consent and safety steps apply to a{" "}
+          <Link
+            href="/blogs/school-picnic-farmhouse-near-delhi"
+            className="underline"
+          >
+            school picnic at a farmhouse
+          </Link>{" "}
+          for junior classes.
         </p>
 
         <ol className="list-decimal pl-8 space-y-3 mb-10">

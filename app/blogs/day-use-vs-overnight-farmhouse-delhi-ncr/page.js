@@ -209,7 +209,15 @@ export default function Page() {
           </a>{" "}
           showed day-escape tickets from about ₹599 to ₹3,304 per person with
           morning start times. Those are shared experiences, though. A private
-          day-use booking gives your group the property to itself.
+          day-use booking gives your group the property to itself, which is
+          why schools often choose it for a{" "}
+          <Link
+            href="/blogs/school-picnic-farmhouse-near-delhi"
+            className="text-black underline font-semibold"
+          >
+            school picnic at a farmhouse near Delhi
+          </Link>
+          .
         </p>
 
         <h3 className="text-black text-2xl font-bold mt-8 mb-4">
