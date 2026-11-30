@@ -688,7 +688,15 @@ export default function Page() {
           people who could not travel, and keep it a party rather than a
           repeat of the wedding. A Delhi NCR farmhouse suits this well
           because it can host a large guest list close to where most of them
-          live.
+          live. The same applies to a reception after a registry signing; see
+          our{" "}
+          <Link
+            href="/blogs/court-marriage-reception-farmhouse-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            court marriage and farmhouse reception guide
+          </Link>
+          .
         </p>
 
         <ul className="list-disc pl-8 space-y-3 mb-10">

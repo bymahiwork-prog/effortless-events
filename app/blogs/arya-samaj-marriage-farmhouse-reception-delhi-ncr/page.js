@@ -688,7 +688,14 @@ export default function BlogPage() {
           Interfaith couples should be careful: in the 2025 case reported by
           ThePrint, the Allahabad High Court said an Arya Samaj marriage could
           not be valid without a proper conversion. The Special Marriage Act
-          exists for marriages across religions. If you are leaning towards a
+          exists for marriages across religions; our{" "}
+          <Link
+            href="/blogs/court-marriage-reception-farmhouse-delhi-ncr"
+            className={linkClass}
+          >
+            court marriage and farmhouse reception guide
+          </Link>{" "}
+          walks through its 30-day timeline. If you are leaning towards a
           registered marriage with a small celebration, our{" "}
           <Link
             href="/blogs/intimate-farmhouse-wedding-delhi-ncr"
