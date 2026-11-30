@@ -432,7 +432,14 @@ export default function BlogPage() {
           Sohna Road, in Noida or in Faridabad may have four to eight
           bedrooms, which suits an intimate wedding or a family that wants to
           host the haldi, mehendi and wedding at one property over two or
-          three days.
+          three days, as in a{" "}
+          <Link
+            href="/blogs/budget-destination-wedding-near-delhi"
+            className="text-black underline font-semibold"
+          >
+            budget destination wedding near Delhi
+          </Link>
+          .
         </p>
 
         <p className="mb-8">

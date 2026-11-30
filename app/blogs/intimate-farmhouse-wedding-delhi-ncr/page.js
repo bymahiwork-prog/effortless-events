@@ -260,7 +260,14 @@ export default function BlogPage() {
           <li>
             <strong>Stay options:</strong> some properties have rooms for the
             couple and close family, so getting ready and the after-party
-            happen on site. For relatives flying in, see our guide to{" "}
+            happen on site, or even a two-day{" "}
+            <Link
+              href="/blogs/budget-destination-wedding-near-delhi"
+              className="text-black underline font-semibold"
+            >
+              budget destination wedding near Delhi
+            </Link>
+            . For relatives flying in, see our guide to{" "}
             <Link
               href="/blogs/wedding-guest-accommodation-delhi-ncr"
               className="text-black underline font-semibold"
