@@ -647,7 +647,15 @@ export default function Page() {
         <p className="mb-8">
           Most companies balance individual, team and long-service awards, and
           keep the total to about 12–25 trophies so the ceremony stays under
-          an hour. A common mix:
+          an hour. (Rewarding dealers and distributors rather than employees?
+          See our{" "}
+          <Link
+            href="/blogs/dealer-meet-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            dealer meet guide for Delhi NCR
+          </Link>
+          .) A common mix:
         </p>
 
         <div className="overflow-x-auto mb-12">

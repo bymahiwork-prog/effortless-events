@@ -269,7 +269,15 @@ export default function Page() {
           Choose the format by who must leave the room convinced. A media
           launch needs a tight presentation and fast access to spokespeople; a
           dealer launch needs pricing, schemes and a celebration; a customer
-          or creator launch needs hands-on time and things worth filming.
+          or creator launch needs hands-on time and things worth filming. If
+          the launch is part of a bigger dealer gathering, our{" "}
+          <Link
+            href="/blogs/dealer-meet-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            dealer meet guide for Delhi NCR
+          </Link>{" "}
+          covers agenda, awards and per-dealer costs.
         </p>
 
         <div className="overflow-x-auto mb-12">
