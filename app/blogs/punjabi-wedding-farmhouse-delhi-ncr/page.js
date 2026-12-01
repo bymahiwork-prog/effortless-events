@@ -272,7 +272,12 @@ export default function BlogPage() {
           , which is a selection rather than a full muhurat list. Panchangs
           differ: WedMeGood also lists 1 and 10 January, which fall inside
           Kharmas on other calendars. Confirm your date and muhurat time with
-          your family pandit.
+          your family pandit. Thursday 11 February is Basant Panchami, a
+          traditional abujh date; our{" "}
+          <Link href="/blogs/basant-panchami-wedding-farmhouse-delhi-ncr" className={linkClass}>
+            Basant Panchami wedding guide
+          </Link>{" "}
+          covers planning a weekday wedding on it.
         </p>
 
         <ul className="list-disc pl-8 space-y-3 mb-8">

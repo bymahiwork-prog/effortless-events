@@ -186,7 +186,12 @@ export default function Page() {
           All prices in this guide are planning estimates for Delhi NCR and
           vary by area, date, menu and vendor. Muhurat dates and times come
           from published panchang sites and differ between sources; always
-          confirm with your family pandit.
+          confirm with your family pandit. Basant Panchami (Thu 11 Feb 2027)
+          is also a popular all-day option; see our{" "}
+          <Link href="/blogs/basant-panchami-wedding-farmhouse-delhi-ncr" className={link}>
+            Basant Panchami wedding guide
+          </Link>
+          .
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
