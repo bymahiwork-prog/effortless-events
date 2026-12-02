@@ -539,7 +539,14 @@ export default function Page() {
           >
             corporate event ideas in Delhi NCR
           </Link>
-          .
+          . If your team wants proper matches and trophies, plan a{" "}
+          <Link
+            href="/blogs/corporate-sports-day-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            corporate sports day
+          </Link>{" "}
+          instead.
         </p>
 
         {/* =====================================================

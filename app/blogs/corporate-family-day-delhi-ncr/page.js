@@ -459,7 +459,14 @@ export default function BlogPage() {
                   Club or sports ground
                 </td>
                 <td className="border border-gray-300 p-4">
-                  Sports-day style family events, very large groups
+                  Sports-day style family events, very large groups (see our{" "}
+                  <Link
+                    href="/blogs/corporate-sports-day-delhi-ncr"
+                    className="underline"
+                  >
+                    corporate sports day guide
+                  </Link>
+                  )
                 </td>
                 <td className="border border-gray-300 p-4">
                   Often basic washrooms and little shade; food and décor must
