@@ -109,7 +109,15 @@ export default function BlogPage() {
           grandparents who need a ground-floor room — all during the busiest
           hotel weeks of the year. This guide compares hotel rooms, villas and
           farmhouses with rooms for out-of-town guests, shows how many rooms
-          to book, and gives 2026 cost estimates and a booking timeline.
+          to book, and gives 2026 cost estimates and a booking timeline. If
+          the couple themselves live overseas, start with our{" "}
+          <Link
+            href="/blogs/nri-wedding-farmhouse-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            NRI wedding in Delhi NCR guide
+          </Link>
+          .
         </p>
 
         <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-8 mb-10">

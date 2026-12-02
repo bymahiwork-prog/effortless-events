@@ -547,7 +547,15 @@ export default function BlogPage() {
               January 2025 report
             </ExtLink>{" "}
             counted over 270 delayed flights at Delhi in one morning, so ask
-            outstation guests to arrive the day before.
+            outstation guests to arrive the day before. Guests flying in from
+            abroad need a longer buffer; see our{" "}
+            <Link
+              href="/blogs/nri-wedding-farmhouse-delhi-ncr"
+              className="text-black underline font-semibold"
+            >
+              NRI wedding planning guide
+            </Link>
+            .
           </li>
         </ul>
 
