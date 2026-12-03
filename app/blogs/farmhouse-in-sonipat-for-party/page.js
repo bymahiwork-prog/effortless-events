@@ -708,6 +708,13 @@ export default function Page() {
             className="text-black underline font-semibold"
           >
             farmhouse in Panipat for a party
+          </Link>{" "}
+          or a{" "}
+          <Link
+            href="/blogs/farmhouse-in-karnal-for-party"
+            className="text-black underline font-semibold"
+          >
+            farmhouse in Karnal for a party
           </Link>
           .
         </p>

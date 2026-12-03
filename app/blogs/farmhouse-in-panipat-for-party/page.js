@@ -384,6 +384,13 @@ export default function Page() {
           >
             farmhouse in North Delhi for a party
           </Link>
+          . If most guests live further up NH-44, compare a{" "}
+          <Link
+            href="/blogs/farmhouse-in-karnal-for-party"
+            className="text-black underline font-semibold"
+          >
+            farmhouse in Karnal for a party
+          </Link>
           .
         </p>
 
