@@ -322,7 +322,14 @@ export default function Page() {
           >
             farmhouse in Sonipat for a party
           </Link>
-          . If most of your guests live in South Delhi instead, compare with
+          , or a{" "}
+          <Link
+            href="/blogs/farmhouse-in-panipat-for-party"
+            className="text-black underline font-semibold"
+          >
+            farmhouse in Panipat for a party
+          </Link>{" "}
+          for guest lists centred on Panipat and Karnal. If most of your guests live in South Delhi instead, compare with
           a{" "}
           <Link
             href="/blogs/farmhouse-in-chattarpur-for-party"

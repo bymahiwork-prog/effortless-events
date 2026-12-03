@@ -701,7 +701,15 @@ export default function Page() {
           farm near Murthal. Pick the area by where guests live, compare the
           full total, arrange a Haryana liquor permit rather than a Delhi
           P-10, end outdoor music by 10 PM and plan beds or cabs for foggy
-          winter nights.
+          winter nights. If most of your guests live further up NH-44, compare
+          a{" "}
+          <Link
+            href="/blogs/farmhouse-in-panipat-for-party"
+            className="text-black underline font-semibold"
+          >
+            farmhouse in Panipat for a party
+          </Link>
+          .
         </p>
       </article>
 
