@@ -498,7 +498,15 @@ export default function Page() {
           >
             day-use vs overnight farmhouse bookings
           </Link>{" "}
-          explains typical day-slot timings.
+          explains typical day-slot timings. Booking for a brand ad, music
+          video or YouTube shoot instead? See our guide to renting a{" "}
+          <Link
+            href="/blogs/farmhouse-for-shoot-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            farmhouse for a shoot in Delhi NCR
+          </Link>
+          .
         </p>
 
         <h3 className="text-black text-2xl font-bold mt-8 mb-4">

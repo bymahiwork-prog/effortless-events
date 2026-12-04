@@ -216,6 +216,13 @@ export default function Page() {
             className="text-black underline font-semibold"
           >
             school picnic at a farmhouse near Delhi
+          </Link>{" "}
+          and production teams book day slots when renting a{" "}
+          <Link
+            href="/blogs/farmhouse-for-shoot-delhi-ncr"
+            className="text-black underline font-semibold"
+          >
+            farmhouse for a shoot in Delhi NCR
           </Link>
           .
         </p>
