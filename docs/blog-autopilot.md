@@ -3,6 +3,16 @@
 Scheduled runs publish one new blog post per run (10:00 and 18:00 IST).
 Each run reads this file, researches what to write next (trend + rankability), publishes one post, and logs a ranking brief for it.
 
+## Topic focus: Airbnb stays (from 4 Dec 2026 — Mahi's instruction)
+
+Every post from now on must target an **Airbnb / short-term-rental search intent** in or near Delhi NCR: booking and using Airbnb villas, farmstays, pool villas and apartments in Delhi, Gurgaon, Noida, Faridabad and weekend spots near Delhi. Pick from the Airbnb backlog below or a new Airbnb angle found in research; the general backlog is paused.
+- Still apply Step 1 in full (timing, demand, rankability). Seasonal Airbnb angles count: New Year, winter weekends, long weekends, Holi, summer pool stays, monsoon farmstays.
+- Rules or policies of Airbnb itself (party ban, cancellation, AirCover, deposits, ID checks, house rules) must be cited to Airbnb's own Help Centre or newsroom pages, or reputable press; never paraphrase from memory.
+- Do not cannibalise the existing Airbnb-related posts: `best-airbnb-farmhouse-for-private-party-delhi-ncr`, `airbnb-booking-weekend-getaway-delhi-ncr` (if present), `why-booking-an-airbnb-is-the-smart-choice`, `family-staycation-villa-near-delhi`, `workation-villa-near-delhi`, `couple-friendly-farmhouse-near-delhi`, `pet-friendly-farmhouse-near-delhi`, `farmhouse-with-heated-pool-near-delhi`, `best-farmhouses-near-delhi-weekend-getaways`.
+- Never name or recommend specific Airbnb listings as facts unless they appear in `data/venues.json`.
+- CTA links to `/apartments` (stays) and/or `/farmhouses`; category on the card is usually "Stays".
+- Link out to 2–3 related posts, preferring the Airbnb/stay posts above, and link in from 1–2 of them.
+
 ## Step 1 — Choose a topic that is trending AND rankable
 
 Do not just take the next backlog item. Each run does this research first (WebSearch + WebFetch):
@@ -199,6 +209,24 @@ If the chosen topic is from the backlog, tick it. If it is new, add it as a tick
 - [x] Farmhouse in Panipat for a party: areas (HUDA sectors, GT Road/NH-44, Model Town, Shodapur/Bhagat Nagar, Assandh Road/Tehsil Camp, Samalkha side), Weddingz ~81 farmhouse/villa listings (HUDA 38, GT Road 24), VenueLook Dec 2026 listed veg per-plate ₹1,100–₹3,800 (most ₹1,500–₹1,900), full-day ₹2.5–₹6.4L, half-day minimum ₹10k–₹1L+, estimates and three sample budgets, Panipat vs Sonipat vs North Delhi table, VedicFeed Dec 2026/Jan 2027 dates + Kharmas (Hindupad) + Lohri Wed 13 Jan 2027, Haryana L-12A/10 PM/GRAP rules, ~90 km and 2–2.5 h drive with Delhi–Panipat–Karnal Namo Bharat targeted 2030 (Business Today 22 Nov 2026), fog plan and checklist
 - [x] Farmhouse in Karnal for a party: areas (Sector 32, Jhanjhari on NH-44, Sector 5/14, Pingli Karnal Road and Kunjpura Road, Model Town/Railway Road/Dyal Singh Colony, Gharaunda), listed per-plate rates (VenueLook Dec 2026: 26 wedding-farmhouse venues ₹950–₹4,100, most ₹1,600–₹2,500; 34 farm houses/party places, half-day ₹10,000–₹1 lakh+; birthday page 32 venues, 50 guests ₹20,000–₹1 lakh; WeddingWire from ₹700–₹1,600), sample budgets, Haryana L-12A/10 PM/GRAP rules, Delhi drive (Haryana Tourism 123 km) and Namo Bharat DPR status (Business Today Sep 2026), fog plan, Karnal vs Panipat vs Sonipat and checklist
 - [x] Farmhouse for a shoot in Delhi NCR (ad films, music videos, YouTube/reels): listed rents (Sloshout Gurgaon shoot-tagged farms ₹17,000–₹35,000/night, 15 listings, Dec 2026; VenueLook 552 Delhi video-shoot venues, full-day cards ~₹12,000–₹2.5L, FAQ half-day ~₹10,000–₹1L+), cost-line estimates and three sample location budgets, area table (Chattarpur, Sohna Road/Aravali Retreat/Gwal Pahari/Mangar/Baliawas, Manesar, Noida Sector 135, Bijwasan, Murthal), Delhi Film Policy 2022 guidelines (private location = location agreement with owner under intimation to DTTDC; e-Film Clearance 15 days, no registration fee; MHA for high-security zones), MCD fee cut ₹75,000→₹25,000/day and Metro ₹2–3L (Pioneer Sep 2025), drone airspace zones (PIB 24 Sep 2021), 10 PM playback/GRAP generator notes, season table (Pioneer Feb 2026: zero Dec 2025 applications in severe air, shoots back Jan–Feb; LineProducersIndia checklist: avoid early-Jan fog, post-Diwali smog), location-agreement points, recce checklist and shoot-day plan
+
+### Airbnb backlog (active — use this first)
+
+- [ ] Can you throw a party at an Airbnb in Delhi NCR? (Airbnb's party ban, New Year anti-party checks, event-friendly hosts, what to ask)
+- [ ] Airbnb for New Year's Eve near Delhi: booking rules, prices and what is allowed
+- [ ] Airbnb villa with a private pool in Gurgaon: areas, cost, what to check
+- [ ] Airbnb in Noida and Greater Noida for groups and families
+- [ ] Airbnb vs hotel in Delhi NCR for a family or group trip
+- [ ] Airbnb cancellation and refund policy explained for guests in India
+- [ ] Airbnb security deposit, damage claims and AirCover: what guests in India should know
+- [ ] Birthday staycation at an Airbnb near Delhi
+- [ ] Airbnb farmstay near Delhi for a winter weekend
+- [ ] Airbnb near Delhi airport (Aerocity, Dwarka, Gurgaon) for layovers and early flights
+- [ ] Monthly / long-stay Airbnb in Gurgaon or Noida for relocation
+- [ ] How to spot a fake Airbnb listing and off-platform payment scams in Delhi NCR
+- [ ] Airbnb safety checklist for solo and women travellers in Delhi NCR
+- [ ] Airbnb for Holi near Delhi: colour-play rules, deposits and cleaning fees
+- [ ] Hosting on Airbnb in Delhi NCR: registration (Delhi B&B scheme, Haryana/UP homestay rules), GST and society rules
 
 ## Published log
 
