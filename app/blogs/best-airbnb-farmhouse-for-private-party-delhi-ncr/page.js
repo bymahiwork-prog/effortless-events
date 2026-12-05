@@ -169,6 +169,14 @@ export default function BlogPage() {
         <p className="mb-8">
           Whether you&apos;re inviting 20 guests or over 200, Delhi NCR offers
           Airbnb farmhouses suitable for every celebration style and budget.
+          Before you book, check{" "}
+          <Link
+            href="/blogs/party-at-airbnb-delhi-ncr"
+            className="underline"
+          >
+            what Airbnb&apos;s party rules actually allow
+          </Link>
+          .
         </p>
           <h2 className="text-black text-3xl font-bold mt-12 mb-6">
           What Makes a Good Party Farmhouse?

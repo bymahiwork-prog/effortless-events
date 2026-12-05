@@ -770,7 +770,14 @@ export default function BlogPage() {
           </li>
           <li>
             Maximum party guests and the separate overnight guest limit;
-            extra mattress charges.
+            extra mattress charges. (Booking through Airbnb? Read{" "}
+            <Link
+              href="/blogs/party-at-airbnb-delhi-ncr"
+              className="underline"
+            >
+              whether you can throw a party at an Airbnb
+            </Link>{" "}
+            first.)
           </li>
           <li>
             Indoor hall size, and whether music is allowed inside after 10 PM.
