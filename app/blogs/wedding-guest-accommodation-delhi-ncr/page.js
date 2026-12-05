@@ -477,7 +477,12 @@ export default function BlogPage() {
           Book stays within 20–30 minutes of the venue, not near the airport
           or the family home. Late-night wedding traffic, fog on winter
           nights and long baraat processions make a short drive back the most
-          valuable thing you can give tired guests.
+          valuable thing you can give tired guests. Guests who only need a
+          night before an early flight can look at an{" "}
+          <Link href="/blogs/airbnb-near-delhi-airport" className="underline">
+            Airbnb near Delhi airport
+          </Link>{" "}
+          instead.
         </p>
 
         <div className="overflow-x-auto mb-8">

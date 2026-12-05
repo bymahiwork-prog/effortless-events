@@ -549,7 +549,11 @@ export default function BlogPage() {
         <ul className="list-disc pl-8 space-y-3 mb-10">
           <li>
             <strong>Sunday–Monday:</strong> overseas guests land; airport
-            pick-ups; rest days.
+            pick-ups; rest days (for very late landings, an{" "}
+            <Link href="/blogs/airbnb-near-delhi-airport" className="underline">
+              Airbnb near Delhi airport
+            </Link>{" "}
+            saves a night-time drive).
           </li>
           <li>
             <strong>Tuesday:</strong> family lunch at home; shopping and
