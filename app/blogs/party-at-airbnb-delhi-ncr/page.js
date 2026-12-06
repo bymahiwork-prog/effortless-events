@@ -579,7 +579,14 @@ export default function BlogPage() {
           >
             guide to booking a farmhouse safely
           </Link>{" "}
-          lists the warning signs of a fake listing.
+          lists the warning signs of a fake listing, and our guide to{" "}
+          <Link
+            href="/blogs/fake-airbnb-listing-scams-delhi-ncr"
+            className="underline"
+          >
+            fake Airbnb listing scams
+          </Link>{" "}
+          explains the &quot;pay by UPI for a discount&quot; trick.
         </p>
 
         {/* =====================================================

@@ -466,7 +466,15 @@ export default function Page() {
             pay and communicate through Airbnb
           </a>
           ; a host who moves you to WhatsApp and a direct transfer usually
-          takes you outside the platform&apos;s protection.
+          takes you outside the platform&apos;s protection. Our guide to{" "}
+          <Link
+            href="/blogs/fake-airbnb-listing-scams-delhi-ncr"
+            className="underline"
+          >
+            fake Airbnb listing scams in Delhi NCR
+          </Link>{" "}
+          covers the Airbnb-specific tricks, from fake support numbers to
+          lookalike payment links.
         </p>
 
         {/* =====================================================
