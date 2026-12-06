@@ -255,7 +255,12 @@ export default function BlogPage() {
 
         <p className="mb-8">
           A large outdoor area also gives children and adults more freedom to
-          enjoy the property.
+          enjoy the property. If you would rather stay on a working farm with
+          fields and farm-cooked food, see our guide to choosing an{" "}
+          <Link href="/blogs/airbnb-farmstay-near-delhi" className="underline">
+            Airbnb farmstay near Delhi
+          </Link>
+          .
         </p>
 
         {/* 5 PRIVACY */}

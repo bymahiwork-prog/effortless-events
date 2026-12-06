@@ -540,6 +540,15 @@ export default function BlogPage() {
           <li>A short morning walk in the Aravalli belt (Sohna, Faridabad)</li>
         </ul>
 
+        <p className="mb-8">
+          If the children would enjoy fields, animals and a kitchen garden
+          more than a pool, look at an{" "}
+          <Link href="/blogs/airbnb-farmstay-near-delhi" className="underline">
+            Airbnb farmstay near Delhi
+          </Link>{" "}
+          instead of a villa.
+        </p>
+
         <h3 className="text-black text-2xl font-bold mt-10 mb-4">
           Sample two-night family staycation plan
         </h3>
