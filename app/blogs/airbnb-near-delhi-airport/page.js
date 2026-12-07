@@ -276,7 +276,15 @@ export default function BlogPage() {
             DMRC details reported by ThePrint
           </a>
           . Dwarka&apos;s sectors have plenty of 2–3 BHK flats, so a family
-          can share one apartment instead of two hotel rooms.
+          can share one apartment instead of two hotel rooms. Visiting a
+          trade show? See{" "}
+          <Link
+            href="/blogs/airbnb-near-bharat-mandapam-yashobhoomi"
+            className="underline"
+          >
+            where to stay near Yashobhoomi and Bharat Mandapam
+          </Link>
+          .
         </p>
 
         {/* =====================================================

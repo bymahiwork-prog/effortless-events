@@ -236,7 +236,15 @@ export default function BlogPage() {
             >
               The Tribune
             </a>
-            , so expect busy hotels and roads around those venues that week.
+            , so expect busy hotels and roads around those venues that week. For
+            outstation delegates, see our guide to{" "}
+            <Link
+              href="/blogs/airbnb-near-bharat-mandapam-yashobhoomi"
+              className="underline"
+            >
+              Airbnb stays near Bharat Mandapam and Yashobhoomi
+            </Link>
+            .
           </li>
         </ul>
 
