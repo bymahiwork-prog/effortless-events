@@ -520,7 +520,14 @@ export default function BlogPage() {
           hours, must submit a C-Form to the FRRO, with the check-in form due
           within 24 hours of arrival and a separate form for each guest.
           Hosts are also told to keep a signed guest register for every
-          guest, Indian or foreign.
+          guest, Indian or foreign. See our guide to{" "}
+          <Link
+            href="/blogs/airbnb-rules-delhi-ncr-hosts"
+            className="underline"
+          >
+            Airbnb host rules in Delhi NCR
+          </Link>{" "}
+          for the full list of host duties.
         </p>
 
         <p className="mb-8">

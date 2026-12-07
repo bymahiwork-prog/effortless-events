@@ -480,7 +480,14 @@ export default function BlogPage() {
           <li>
             <strong>Society and RWA rules:</strong> many Gurgaon and Noida
             societies restrict visitors, terrace use, parking and late
-            noise, whatever the Airbnb listing says.
+            noise, whatever the Airbnb listing says. Our guide to{" "}
+            <Link
+              href="/blogs/airbnb-rules-delhi-ncr-hosts"
+              className="underline"
+            >
+              Airbnb rules for hosts in Delhi NCR
+            </Link>{" "}
+            explains why.
           </li>
           <li>
             <strong>Firecrackers and bonfires:</strong> check the current
