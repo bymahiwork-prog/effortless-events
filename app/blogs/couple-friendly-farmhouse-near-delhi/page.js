@@ -341,6 +341,13 @@ export default function BlogPage() {
             Add a short watermark on the copy, such as &quot;For [property
             name] stay on [date] only&quot;.
           </li>
+          <li>
+            Booking on Airbnb instead? Its rules on copies are stricter; see{" "}
+            <Link href="/blogs/airbnb-id-proof-delhi-ncr" className="underline">
+              Airbnb ID proof in Delhi NCR
+            </Link>
+            .
+          </li>
         </ul>
 
         {/* =====================================================

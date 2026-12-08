@@ -335,7 +335,7 @@ export default function BlogPage() {
         </p>
 
         <p className="mb-8">
-          For Indian guests, ask for a government photo ID for each adult and note arrival and departure times. Accept a masked Aadhaar, and store copies safely. Guests landing at IGI often ask what they need to carry; our guide to <Link href="/blogs/airbnb-near-delhi-airport" className="underline">Airbnbs near Delhi airport</Link> explains it from their side.
+          For Indian guests, ask for a government photo ID for each adult and note arrival and departure times. Accept a masked Aadhaar, and store copies safely. Guests landing at IGI often ask what they need to carry; our guide to <Link href="/blogs/airbnb-near-delhi-airport" className="underline">Airbnbs near Delhi airport</Link> explains it from their side. For bookings made from 20 November 2026, Airbnb limits when you may keep a copy at all; see our guide to <Link href="/blogs/airbnb-id-proof-delhi-ncr" className="underline">Airbnb ID proof in Delhi NCR</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
