@@ -284,6 +284,13 @@ export default function BlogPage() {
           >
             where to stay near Yashobhoomi and Bharat Mandapam
           </Link>
+          . Flying from Jewar instead? Read our guide to an{" "}
+          <Link
+            href="/blogs/airbnb-near-noida-airport-jewar"
+            className="underline"
+          >
+            Airbnb near Noida airport
+          </Link>
           .
         </p>
 

@@ -229,7 +229,14 @@ export default function Page() {
               opened for commercial flights on 15 June 2026
             </a>
             , so relatives coming for a family function can land on the
-            Yamuna Expressway side instead of crossing Delhi from IGI.
+            Yamuna Expressway side instead of crossing Delhi from IGI. See{" "}
+            <Link
+              href="/blogs/airbnb-near-noida-airport-jewar"
+              className="text-black underline font-semibold"
+            >
+              where to stay near Noida airport
+            </Link>
+            .
           </li>
         </ul>
 
