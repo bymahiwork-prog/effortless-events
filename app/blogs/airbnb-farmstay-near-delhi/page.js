@@ -559,7 +559,12 @@ export default function BlogPage() {
           check-in and Moderate until 5 days before, while Firm and Strict
           keep much more of your money in the final weeks. If you are booking
           a big villa for a long weekend weeks ahead, read the policy line on
-          the listing before you pay.
+          the listing before you pay. Our guide to the{" "}
+          <Link href="/blogs/airbnb-cancellation-policy-india" className="underline">
+            Airbnb cancellation policy in India
+          </Link>{" "}
+          works through refunds in rupees and the cut-off dates for New Year
+          and Republic Day stays.
         </p>
 
         {/* =====================================================

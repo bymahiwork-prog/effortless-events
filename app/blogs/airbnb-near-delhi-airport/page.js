@@ -489,7 +489,12 @@ export default function BlogPage() {
             cancellation policies page
           </a>
           . All standard policies also give a 24-hour free cancellation
-          window if you booked at least 7 days before check-in.
+          window if you booked at least 7 days before check-in. For refund
+          examples and UPI refund times, see our guide to the{" "}
+          <Link href="/blogs/airbnb-cancellation-policy-india" className="underline">
+            Airbnb cancellation policy in India
+          </Link>
+          .
         </p>
 
         <Table
