@@ -413,7 +413,11 @@ export default function BlogPage() {
             </a>
             ; damage claims are generally due within 14 days of check-out.
             Hosts who take a separate refundable deposit can also deduct
-            from it. In May 2026 a Gurgaon host&apos;s video of a
+            from it (see our guide to the{" "}
+            <Link href="/blogs/airbnb-security-deposit-india" className="underline">
+              Airbnb security deposit in India
+            </Link>
+            ). In May 2026 a Gurgaon host&apos;s video of a
             post-party clean-up, with a broken Wi-Fi unit, knife-scratched
             chairs and a ruined sofa, went viral, as{" "}
             <a

@@ -427,7 +427,11 @@ export default function BlogPage() {
             connected property-management software may collect a deposit
             off-platform, but only if it is listed in the fee field so you see
             it before booking. A deposit that appears only in a WhatsApp
-            message is not that.
+            message is not that. Our guide to the{" "}
+            <Link href="/blogs/airbnb-security-deposit-india" className="underline">
+              Airbnb security deposit in India
+            </Link>{" "}
+            explains what to say to a host who asks for one.
           </li>
           <li>
             <strong>Taxes:</strong> the policy does not allow taxes to be
