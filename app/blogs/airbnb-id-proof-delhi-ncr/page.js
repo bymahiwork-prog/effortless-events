@@ -329,7 +329,7 @@ export default function BlogPage() {
         </ul>
 
         <p className="mb-8">
-          A request to leave Airbnb, pay by UPI and send Aadhaar photos all at once is a warning sign. Our guide to <Link href="/blogs/fake-airbnb-listing-scams-delhi-ncr" className="underline">fake Airbnb listing scams</Link> shows how these frauds work.
+          A request to leave Airbnb, pay by UPI and send Aadhaar photos all at once is a warning sign. Our guide to <Link href="/blogs/fake-airbnb-listing-scams-delhi-ncr" className="underline">fake Airbnb listing scams</Link> shows how these frauds work, and women staying alone can use our <Link href="/blogs/airbnb-safety-women-delhi-ncr" className="underline">Airbnb safety checklist for women</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

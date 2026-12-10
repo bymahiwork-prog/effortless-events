@@ -650,7 +650,12 @@ export default function BlogPage() {
           <Link href="/blogs/airbnb-near-delhi-airport" className="underline">
             Airbnb near Delhi airport
           </Link>{" "}
-          covers areas, check-in times and fog-season refunds.
+          covers areas, check-in times and fog-season refunds. Travelling
+          alone? Read our{" "}
+          <Link href="/blogs/airbnb-safety-women-delhi-ncr" className="underline">
+            Airbnb safety checklist for women in Delhi NCR
+          </Link>
+          .
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
