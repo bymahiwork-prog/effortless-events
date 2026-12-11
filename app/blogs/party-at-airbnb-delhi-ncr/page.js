@@ -565,7 +565,12 @@ export default function BlogPage() {
         <p className="mb-8">
           Send these through Airbnb messages so the answers stay on record.
           Be upfront about the occasion; it protects you if anything is
-          disputed later.
+          disputed later. For a quieter one- or two-night birthday stay, see
+          our{" "}
+          <Link href="/blogs/birthday-staycation-airbnb-near-delhi" className="underline">
+            birthday staycation near Delhi guide
+          </Link>
+          .
         </p>
 
         <ol className="list-decimal pl-8 space-y-3 mb-8">

@@ -311,7 +311,15 @@ export default function BlogPage() {
           </li>
           <li>
             <strong>Lohri:</strong> Wednesday 13 January 2027, with most
-            celebrations on the weekend before.
+            celebrations on the weekend before. Planning a farmstay for a
+            birthday instead? Our{" "}
+            <Link
+              href="/blogs/birthday-staycation-airbnb-near-delhi"
+              className="underline"
+            >
+              birthday staycation near Delhi guide
+            </Link>{" "}
+            covers what hosts allow.
           </li>
           <li>
             <strong>Republic Day:</strong> Tuesday 26 January 2027; take
