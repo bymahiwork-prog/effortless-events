@@ -376,7 +376,12 @@ export default function BlogPage() {
           Some properties in the Aravalli and Yamuna floodplain belts have
           faced sealing or demolition in recent years. Before paying, ask the
           host for proof that the property operates legally and has not had a
-          notice, and use a traceable payment method.
+          notice, and use a traceable payment method. If you would rather stay
+          in a city flat than a villa, our guide to an{" "}
+          <Link href="/blogs/airbnb-in-noida-for-family" className="underline">
+            Airbnb in Noida for family
+          </Link>{" "}
+          compares the Noida and Greater Noida sectors.
         </p>
 
         {/* =====================================================

@@ -204,7 +204,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-8">
-          Greater Noida is the best choice for most people, even though it is not the closest. It has the widest range of flats, plus food and cabs at odd hours. <a href="https://www.airbnb.co.in/greater-noida-india/stays" target="_blank" rel="noopener noreferrer" className="underline">Airbnb&apos;s Greater Noida page</a> lists about 3,340 rentals, of which around 3,250 have Wi-Fi and 330 have a pool (checked December 2026).
+          Greater Noida is the best choice for most people, even though it is not the closest. It has the widest range of flats, plus food and cabs at odd hours. <a href="https://www.airbnb.co.in/greater-noida-india/stays" target="_blank" rel="noopener noreferrer" className="underline">Airbnb&apos;s Greater Noida page</a> lists about 3,340 rentals, of which around 3,250 have Wi-Fi and 330 have a pool (checked December 2026). For a longer family or group stay, our guide to an <Link href="/blogs/airbnb-in-noida-for-family" className="underline">Airbnb in Noida for family</Link> compares the Noida and Greater Noida sectors.
         </p>
 
         <Table headers={["Area", "Typical stays", "Drive to terminal (estimate)", "Best for / watch out"]} rows={areaRows} />
