@@ -547,7 +547,15 @@ export default function BlogPage() {
           >
             Airbnb host rules in Delhi NCR
           </Link>{" "}
-          for the full list of host duties.
+          for the full list of host duties. If you are flying in for
+          treatment, our guide to an{" "}
+          <Link
+            href="/blogs/airbnb-near-medanta-gurgaon"
+            className="underline"
+          >
+            Airbnb near Medanta Gurgaon
+          </Link>{" "}
+          covers stays near the city&apos;s big hospitals.
         </p>
 
         <p className="mb-8">

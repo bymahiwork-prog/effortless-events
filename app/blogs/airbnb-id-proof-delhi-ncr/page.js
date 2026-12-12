@@ -297,7 +297,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-8">
-          Foreign guests need a passport and a valid visa, and here a copy is normal. Hosts must report each foreign guest online <a href="https://www.airbnb.co.in/help/article/1641" target="_blank" rel="noopener noreferrer" className="underline">within 24 hours of check-in</a>, with a copy of the visa and the passport photo page. The form was long called Form C and is now Form III. NRIs travelling on an Indian passport check in as Indian citizens.
+          Foreign guests need a passport and a valid visa, and here a copy is normal. Hosts must report each foreign guest online <a href="https://www.airbnb.co.in/help/article/1641" target="_blank" rel="noopener noreferrer" className="underline">within 24 hours of check-in</a>, with a copy of the visa and the passport photo page. The form was long called Form C and is now Form III. NRIs travelling on an Indian passport check in as Indian citizens. Patients coming for treatment can find area and long-stay advice in our guide to an <Link href="/blogs/airbnb-near-medanta-gurgaon" className="underline">Airbnb near Medanta Gurgaon</Link>.
         </p>
 
         <p className="mb-8">
