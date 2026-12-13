@@ -658,7 +658,15 @@ export default function Page() {
           >
             how to book a farmhouse safely
           </Link>{" "}
-          lists the common scams and hidden charges.
+          lists the common scams and hidden charges. Staying a month or more
+          because you are relocating for work? See our guide to a{" "}
+          <Link
+            href="/blogs/monthly-airbnb-gurgaon"
+            className="text-black underline font-semibold"
+          >
+            monthly Airbnb in Gurgaon
+          </Link>
+          .
         </p>
 
         {/* =====================================================

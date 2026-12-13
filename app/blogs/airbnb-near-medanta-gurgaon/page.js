@@ -271,7 +271,7 @@ export default function BlogPage() {
         </p>
 
         <p className="mb-6">
-          Many hosts also set weekly or monthly discounts, so compare the total for 27 nights against 28 or more. Sometimes two shorter bookings with a flexible policy are safer than one long, locked-in one.
+          Many hosts also set weekly or monthly discounts, so compare the total for 27 nights against 28 or more. Sometimes two shorter bookings with a flexible policy are safer than one long, locked-in one. Our guide to a <Link href="/blogs/monthly-airbnb-gurgaon" className="underline">monthly Airbnb in Gurgaon</Link> covers long stays in more detail.
         </p>
 
         <p className="mb-6 font-semibold text-black">
