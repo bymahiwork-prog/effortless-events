@@ -230,7 +230,7 @@ export default function BlogPage() {
         </p>
 
         <ul className="list-disc pl-8 space-y-3 mb-8">
-          <li><strong>Stay the night if</strong> you fly before about 9 AM from Delhi, Gurgaon, Faridabad or Ghaziabad, or you are travelling with small children or older parents in fog season.</li>
+          <li><strong>Stay the night if</strong> you fly before about 9 AM from Delhi, Gurgaon, Faridabad (see our <Link href="/blogs/airbnb-in-faridabad" className="underline">Airbnb in Faridabad guide</Link> for the Faridabad–Jewar link) or Ghaziabad, or you are travelling with small children or older parents in fog season.</li>
           <li><strong>Stay the night if</strong> you land in the evening and your onward drive is long, such as to Agra, Aligarh or a wedding in western UP.</li>
           <li><strong>Skip it if</strong> you live in Greater Noida or along the Noida Expressway, or your flight leaves after about 11 AM.</li>
           <li><strong>Skip it if</strong> you are really flying from Delhi. See our guide to an <Link href="/blogs/airbnb-near-delhi-airport" className="underline">Airbnb near Delhi airport</Link> instead.</li>

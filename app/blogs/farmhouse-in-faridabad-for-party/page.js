@@ -447,7 +447,15 @@ export default function Page() {
             >
               day-use vs overnight farmhouse guide
             </Link>{" "}
-            explains which to book.
+            explains which to book. For a weekend stay rather than a party,
+            see our guide to an{" "}
+            <Link
+              href="/blogs/airbnb-in-faridabad"
+              className="text-black underline font-semibold"
+            >
+              Airbnb in Faridabad
+            </Link>
+            .
           </li>
           <li>
             <strong>Guest count.</strong> Some farms charge a flat rent up to
