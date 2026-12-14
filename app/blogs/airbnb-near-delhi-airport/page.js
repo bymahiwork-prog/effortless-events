@@ -235,7 +235,15 @@ export default function BlogPage() {
           flats; Dwarka and Vasant Kunj are better for space and quiet; and
           Aerocity is the pick if you would rather have a hotel. The right
           choice depends on your terminal, the time of your flight and how
-          many people are travelling.
+          many people are travelling. If you are staying several days to see
+          the city, our guide to the{" "}
+          <Link
+            href="/blogs/best-area-to-stay-in-delhi-airbnb"
+            className="underline"
+          >
+            best area to stay in Delhi on Airbnb
+          </Link>{" "}
+          compares Hauz Khas, Connaught Place and other bases.
         </p>
 
         <Table

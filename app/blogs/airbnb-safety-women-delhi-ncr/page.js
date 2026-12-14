@@ -216,7 +216,7 @@ export default function BlogPage() {
         </h3>
 
         <p className="mb-8">
-          Choose by the building and the route home rather than the postcode. As a rule of thumb, gated apartment societies close to a metro station or a busy main road suit solo stays best: think the societies around Golf Course Road, Sohna Road and Cyber City in Gurgaon, the sector societies near the Blue and Aqua Line stations in Noida, and the residential colonies of South Delhi such as Saket, Malviya Nagar and Greater Kailash. Farmstays in the Aravallis or on the Yamuna Expressway are lovely with friends, but they are isolated at night, so they are a weaker pick for one woman alone.
+          Choose by the building and the route home rather than the postcode. As a rule of thumb, gated apartment societies close to a metro station or a busy main road suit solo stays best: think the societies around Golf Course Road, Sohna Road and Cyber City in Gurgaon, the sector societies near the Blue and Aqua Line stations in Noida, and the residential colonies of South Delhi such as Saket, Malviya Nagar and Greater Kailash. Farmstays in the Aravallis or on the Yamuna Expressway are lovely with friends, but they are isolated at night, so they are a weaker pick for one woman alone. For a neighbourhood-by-neighbourhood comparison inside the city, see our guide to the <Link href="/blogs/best-area-to-stay-in-delhi-airbnb" className="underline">best area to stay in Delhi on Airbnb</Link>.
         </p>
 
         <h3 className="text-black text-2xl font-bold mt-10 mb-4">
