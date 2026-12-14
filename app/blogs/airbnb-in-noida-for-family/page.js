@@ -224,7 +224,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-6">
-          A family or group gets more room for the money. A 3BHK flat with a kitchen often costs about the same as two hotel rooms, and everyone stays together, cooks breakfast and has a living room in the evening. That matters most for elders, small children and visits that run longer than a weekend.
+          A family or group gets more room for the money. A 3BHK flat with a kitchen often costs about the same as two hotel rooms, and everyone stays together, cooks breakfast and has a living room in the evening. That matters most for elders, small children and visits that run longer than a weekend. For a fuller comparison by group size and cost, see our guide to <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel in Delhi</Link>.
         </p>
 
         <p className="mb-6">
