@@ -639,7 +639,11 @@ export default function Page() {
           <li>
             <strong>Pre-wedding functions:</strong> haldi, mehendi or sangeet
             for families in Ghaziabad and East Delhi, with relatives from
-            Meerut arriving by Namo Bharat.
+            Meerut arriving by Namo Bharat (our{" "}
+            <Link href="/blogs/airbnb-in-ghaziabad" className="underline">
+              Airbnb in Ghaziabad guide
+            </Link>{" "}
+            covers where outstation relatives can stay).
           </li>
           <li>
             <strong>Society and kitty get-togethers:</strong> a weekday lunch

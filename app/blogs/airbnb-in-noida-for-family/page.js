@@ -269,7 +269,7 @@ export default function BlogPage() {
         </h3>
 
         <p className="mb-6">
-          If you are visiting relatives who live there, or staying for a few weeks, Greater Noida West usually gives the most space for the price. It has no metro yet. An Aqua Line extension from Sector 51 to Knowledge Park V, with 11 new stations, had its project report approved by the UP Cabinet in November 2024, Housing.com reports. Until it opens, plan on cabs and allow extra time in the evening rush.
+          If you are visiting relatives who live there, or staying for a few weeks, Greater Noida West usually gives the most space for the price. It has no metro yet. An Aqua Line extension from Sector 51 to Knowledge Park V, with 11 new stations, had its project report approved by the UP Cabinet in November 2024, Housing.com reports. Until it opens, plan on cabs and allow extra time in the evening rush. If your family is in Indirapuram, Vaishali or Raj Nagar Extension, see our guide to an <Link href="/blogs/airbnb-in-ghaziabad" className="underline">Airbnb in Ghaziabad</Link> instead.
         </p>
 
         <h3 className="text-black text-2xl font-bold mt-10 mb-4">
