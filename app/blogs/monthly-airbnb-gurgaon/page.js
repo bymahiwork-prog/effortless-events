@@ -235,7 +235,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Before you lease, do the commute from two or three candidate areas at your real office hours. The temporary stay is what gives you time to do this. If your new job is in Noida instead, our guide to an <Link href="/blogs/airbnb-in-noida-for-family" className="underline">Airbnb in Noida for families</Link> compares the sectors there.
+          Before you lease, do the commute from two or three candidate areas at your real office hours. The temporary stay is what gives you time to do this. If your new job is in Noida instead, our guide to an <Link href="/blogs/airbnb-in-noida-for-family" className="underline">Airbnb in Noida for families</Link> compares the sectors there. Only in town for a few nights? See our guide to an <Link href="/blogs/airbnb-in-gurgaon" className="underline">Airbnb in Gurgaon</Link> for short stays.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

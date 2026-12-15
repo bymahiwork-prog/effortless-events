@@ -308,7 +308,7 @@ export default function BlogPage() {
         </h3>
 
         <p className="mb-8">
-          Stay near the airport only for a late arrival, an early flight or a layover. Aerocity itself is a hotel district, while Mahipalpur and Vasant Kunj have flats and rooms. For one or two nights before a flight, see our guide to an <Link href="/blogs/airbnb-near-delhi-airport" className="underline">Airbnb near Delhi airport</Link>, which covers T1 vs T3 and the winter fog. Still deciding between a flat and hotel rooms for a family? Compare them in our <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel in Delhi</Link> guide.
+          Stay near the airport only for a late arrival, an early flight or a layover. Aerocity itself is a hotel district, while Mahipalpur and Vasant Kunj have flats and rooms. For one or two nights before a flight, see our guide to an <Link href="/blogs/airbnb-near-delhi-airport" className="underline">Airbnb near Delhi airport</Link>, which covers T1 vs T3 and the winter fog. Still deciding between a flat and hotel rooms for a family? Compare them in our <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel in Delhi</Link> guide. If your days are in Cyber City or Golf Course Road, our guide to an <Link href="/blogs/airbnb-in-gurgaon" className="underline">Airbnb in Gurgaon</Link> compares its areas instead.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
