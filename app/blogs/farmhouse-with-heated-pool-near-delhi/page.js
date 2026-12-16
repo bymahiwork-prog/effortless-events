@@ -293,7 +293,12 @@ export default function Page() {
           is the best balance. Covered or indoor pools are uncommon at Delhi
           NCR farmhouses, so if you need one, start looking early. If only a
           jacuzzi is heated, plan the party around the lawn rather than the
-          pool.
+          pool. For a couple&apos;s stay built around a tub, see our guide to
+          an{" "}
+          <Link href="/blogs/airbnb-with-jacuzzi-delhi" className="underline">
+            Airbnb with a jacuzzi in Delhi NCR
+          </Link>
+          .
         </p>
 
         {/* =====================================================

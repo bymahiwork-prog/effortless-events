@@ -424,7 +424,11 @@ export default function BlogPage() {
             heated pool farmhouse guide
           </Link>{" "}
           explains heating methods, heat-up time and what to ask the owner.
-          If you do not need to stay the night, a day-use slot can cut the
+          For a warm soak for two instead, see our guide to an{" "}
+          <Link href="/blogs/airbnb-with-jacuzzi-delhi" className="underline">
+            Airbnb with a jacuzzi in Delhi NCR
+          </Link>
+          . If you do not need to stay the night, a day-use slot can cut the
           cost noticeably — see{" "}
           <Link
             href="/blogs/day-use-vs-overnight-farmhouse-delhi-ncr"
