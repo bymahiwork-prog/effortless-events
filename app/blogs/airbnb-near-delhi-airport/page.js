@@ -243,7 +243,15 @@ export default function BlogPage() {
           >
             best area to stay in Delhi on Airbnb
           </Link>{" "}
-          compares Hauz Khas, Connaught Place and other bases.
+          compares Hauz Khas, Connaught Place and other bases. Flying in for
+          a Civil Services interview? Read{" "}
+          <Link
+            href="/blogs/where-to-stay-in-delhi-for-upsc-interview"
+            className="underline"
+          >
+            where to stay in Delhi for a UPSC interview
+          </Link>{" "}
+          instead.
         </p>
 
         <Table

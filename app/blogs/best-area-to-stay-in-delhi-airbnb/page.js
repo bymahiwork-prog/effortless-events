@@ -342,7 +342,7 @@ export default function BlogPage() {
         </p>
 
         <p className="mb-8">
-          If your trip is for a trade show at Bharat Mandapam or Yashobhoomi, prices near those venues rise during big shows; our <Link href="/blogs/airbnb-near-bharat-mandapam-yashobhoomi" className="underline">Airbnb near Bharat Mandapam and Yashobhoomi</Link> guide has the 2027 show dates and areas by metro line.
+          If your trip is for a trade show at Bharat Mandapam or Yashobhoomi, prices near those venues rise during big shows; our <Link href="/blogs/airbnb-near-bharat-mandapam-yashobhoomi" className="underline">Airbnb near Bharat Mandapam and Yashobhoomi</Link> guide has the 2027 show dates and areas by metro line. Coming for a Civil Services personality test at Dholpur House? See <Link href="/blogs/where-to-stay-in-delhi-for-upsc-interview" className="underline">where to stay in Delhi for a UPSC interview</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
