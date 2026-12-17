@@ -260,7 +260,7 @@ export default function BlogPage() {
         </h3>
 
         <p className="mb-6">
-          Hauz Khas is the area most travel guides suggest first, and for good reason. Hauz Khas metro station is an interchange of the Yellow Line, which runs north through Connaught Place to Old Delhi, and the Magenta Line, which runs east towards Kalkaji and Noida&apos;s Botanical Garden. The neighbourhood has a lake park, the Deer Park, old monuments and lots of cafés. Residential blocks in Hauz Khas, Green Park and Safdarjung Enclave are quieter than the Hauz Khas Village strip, which gets loud on weekend nights, so check where the listing sits before you book.
+          Hauz Khas is the area most travel guides suggest first, and for good reason. Hauz Khas metro station is an interchange of the Yellow Line, which runs north through Connaught Place to Old Delhi, and the Magenta Line, which runs east towards Kalkaji and Noida&apos;s Botanical Garden. The neighbourhood has a lake park, the Deer Park, old monuments and lots of cafés. Residential blocks in Hauz Khas, Green Park and Safdarjung Enclave are quieter than the Hauz Khas Village strip, which gets loud on weekend nights, so check where the listing sits before you book. Green Park is also next to AIIMS; families coming for treatment can read our guide on <Link href="/blogs/where-to-stay-near-aiims-delhi" className="underline">where to stay near AIIMS Delhi</Link>.
         </p>
 
         <h3 className="text-black text-2xl font-bold mt-10 mb-4">
