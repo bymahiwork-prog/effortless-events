@@ -582,7 +582,12 @@ export default function BlogPage() {
           <li>
             <strong>Tuesday 26 January:</strong> watch the parade on TV from
             10:30 AM, a tricolour-themed lunch for the kids, check out by
-            early afternoon and drive home in daylight.
+            early afternoon and drive home in daylight. If you would rather
+            see it live on Kartavya Path, read our guide on{" "}
+            <Link href="/blogs/where-to-stay-in-delhi-for-republic-day-parade" className="underline">
+              where to stay in Delhi for the Republic Day parade
+            </Link>
+            .
           </li>
         </ul>
 
