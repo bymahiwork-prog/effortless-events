@@ -249,7 +249,7 @@ export default function BlogPage() {
         </p>
 
         <p className="mb-8">
-          To save, book a Sunday-to-Thursday night, or the Friday before Valentine&apos;s weekend. If you are planning a celebration around the stay, our guide to a <Link href="/blogs/birthday-staycation-airbnb-near-delhi" className="underline">birthday staycation at an Airbnb near Delhi</Link> covers décor costs and surprise set-ups.
+          To save, book a Sunday-to-Thursday night, or the Friday before Valentine&apos;s weekend; our <Link href="/blogs/valentines-day-staycation-airbnb-near-delhi" className="underline">Valentine&apos;s Day staycation guide</Link> covers that weekend&apos;s cut-offs and décor rules. If you are planning a celebration around the stay, our guide to a <Link href="/blogs/birthday-staycation-airbnb-near-delhi" className="underline">birthday staycation at an Airbnb near Delhi</Link> covers décor costs and surprise set-ups.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

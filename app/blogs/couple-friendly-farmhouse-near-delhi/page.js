@@ -465,7 +465,11 @@ export default function BlogPage() {
           </li>
           <li>
             <strong>Valentine&apos;s Day:</strong> Sunday 14 February 2027, so
-            the Saturday night (13 February) is the hardest to get.
+            the Saturday night (13 February) is the hardest to get. Our{" "}
+            <Link href="/blogs/valentines-day-staycation-airbnb-near-delhi" className="underline">
+              Valentine&apos;s Day staycation guide
+            </Link>{" "}
+            compares stay types, costs and cancellation cut-offs.
           </li>
           <li>
             <strong>Ordinary winter weeknights:</strong> the easiest to book
