@@ -271,7 +271,7 @@ export default function BlogPage() {
         <Table headers={["Idea", "What it looks like", "Best stay"]} rows={ideaRows} />
 
         <p className="mb-8">
-          In December and January, plan any swim for the warmest hours. Our guide to a <Link href="/blogs/farmhouse-with-heated-pool-near-delhi" className="underline">farmhouse with a heated pool near Delhi</Link> explains how pool heating works and what to ask. For a couple, our <Link href="/blogs/couple-friendly-farmhouse-near-delhi" className="underline">couple-friendly farmhouse guide</Link> covers ID and privacy questions.
+          In December and January, plan any swim for the warmest hours. Our guide to a <Link href="/blogs/farmhouse-with-heated-pool-near-delhi" className="underline">farmhouse with a heated pool near Delhi</Link> explains how pool heating works and what to ask. For a couple, our <Link href="/blogs/couple-friendly-farmhouse-near-delhi" className="underline">couple-friendly farmhouse guide</Link> covers ID and privacy questions. For a movie-night birthday, see our guide to an <Link href="/blogs/airbnb-with-home-theatre-delhi" className="underline">Airbnb with a home theatre in Delhi NCR</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

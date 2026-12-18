@@ -228,7 +228,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          For most couples in winter, an indoor jacuzzi bathtub is the most practical choice: it is filled fresh for you, it is in a warm room, and it is the cheapest. An outdoor hot tub feels more special but depends on heating and privacy. If you want a heated pool for a group rather than a tub for two, our guide to a <Link href="/blogs/farmhouse-with-heated-pool-near-delhi" className="underline">farmhouse with a heated pool near Delhi</Link> covers pool heating, costs and safe swim hours.
+          For most couples in winter, an indoor jacuzzi bathtub is the most practical choice: it is filled fresh for you, it is in a warm room, and it is the cheapest. An outdoor hot tub feels more special but depends on heating and privacy. If you want a heated pool for a group rather than a tub for two, our guide to a <Link href="/blogs/farmhouse-with-heated-pool-near-delhi" className="underline">farmhouse with a heated pool near Delhi</Link> covers pool heating, costs and safe swim hours. For a night in with a big screen instead, see our guide to an <Link href="/blogs/airbnb-with-home-theatre-delhi" className="underline">Airbnb with a home theatre in Delhi NCR</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
