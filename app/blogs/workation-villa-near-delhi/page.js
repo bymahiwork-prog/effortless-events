@@ -316,7 +316,12 @@ export default function Page() {
           work and sleep, windows kept shut on very poor days, and outdoor time
           planned for the afternoon, when AQI is often lower than in the early
           morning and late evening. If clean air is the main reason you are
-          leaving, a hill stay is the better choice.
+          leaving, a hill stay is the better choice. Staying in the city
+          instead? Our guide to an{" "}
+          <Link href="/blogs/airbnb-with-air-purifier-delhi" className="underline">
+            Airbnb with an air purifier in Delhi
+          </Link>{" "}
+          explains how to size a purifier for a room and what to ask the host.
         </p>
 
         <div className="overflow-x-auto mb-10">
