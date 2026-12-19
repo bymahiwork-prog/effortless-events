@@ -382,7 +382,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-6">
-          Each works for different candidates. A private Airbnb room or studio near the Violet Line suits most people: quiet, close and affordable. A budget hotel near New Delhi station is fine for one night after a late train but is usually farther from Dholpur House and noisier. A friend&apos;s room or PG in Old Rajinder Nagar or Mukherjee Nagar is the cheapest, but you trade sleep and privacy for familiarity, and the commute is longer. If family is coming, a 1BHK or 2BHK flat lets everyone stay together and cook a simple meal the night before.
+          Each works for different candidates. A private Airbnb room or studio near the Violet Line suits most people: quiet, close and affordable. A budget hotel near New Delhi station is fine for one night after a late train but is usually farther from Dholpur House and noisier. A friend&apos;s room or PG in Old Rajinder Nagar or Mukherjee Nagar is the cheapest, but you trade sleep and privacy for familiarity, and the commute is longer. If family is coming, a 1BHK or 2BHK flat lets everyone stay together and cook a simple meal the night before. The same logic applies to other appointment trips; our guide on <Link href="/blogs/where-to-stay-in-delhi-for-us-visa-interview" className="underline">where to stay in Delhi for a US visa interview</Link> covers the embassy and OFC areas.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

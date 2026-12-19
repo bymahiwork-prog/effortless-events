@@ -251,7 +251,14 @@ export default function BlogPage() {
           >
             where to stay in Delhi for a UPSC interview
           </Link>{" "}
-          instead.
+          instead, and for a US visa appointment see{" "}
+          <Link
+            href="/blogs/where-to-stay-in-delhi-for-us-visa-interview"
+            className="underline"
+          >
+            where to stay in Delhi for a US visa interview
+          </Link>
+          .
         </p>
 
         <Table
