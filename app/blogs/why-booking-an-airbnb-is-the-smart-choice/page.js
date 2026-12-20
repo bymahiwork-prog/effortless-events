@@ -133,7 +133,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-8">
-          Travelling as a group often means booking multiple hotel rooms, which can quickly become expensive. Airbnb properties frequently offer better value because several guests can stay together while sharing common facilities, reducing the overall accommodation cost.
+          Travelling as a group often means booking multiple hotel rooms, which can quickly become expensive. Airbnb properties frequently offer better value because several guests can stay together while sharing common facilities, reducing the overall accommodation cost. If your group is 10 people or more, our guide to an <Link href="/blogs/airbnb-for-large-group-near-delhi" className="underline">Airbnb for a large group near Delhi</Link> covers bedrooms, costs and Airbnb&apos;s guest limits.
         </p>
 
         <p className="mb-8">

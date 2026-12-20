@@ -268,7 +268,7 @@ export default function BlogPage() {
         </ul>
 
         <p className="mb-8">
-          If you are arranging rooms for a whole wedding party, our guide to <Link href="/blogs/wedding-guest-accommodation-delhi-ncr" className="underline">wedding guest accommodation in Delhi NCR</Link> covers room counts and when to mix hotel blocks with villas.
+          If you are arranging rooms for a whole wedding party, our guide to <Link href="/blogs/wedding-guest-accommodation-delhi-ncr" className="underline">wedding guest accommodation in Delhi NCR</Link> covers room counts and when to mix hotel blocks with villas. For a group of 10–20 friends or relatives under one roof, see our guide to booking an <Link href="/blogs/airbnb-for-large-group-near-delhi" className="underline">Airbnb for a large group near Delhi</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
