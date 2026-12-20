@@ -299,7 +299,11 @@ export default function BlogPage() {
             DMRC details reported by ThePrint
           </a>
           . Dwarka&apos;s sectors have plenty of 2–3 BHK flats, so a family
-          can share one apartment instead of two hotel rooms. Visiting a
+          can share one apartment instead of two hotel rooms. Our guide to an{" "}
+          <Link href="/blogs/airbnb-in-dwarka" className="underline">
+            Airbnb in Dwarka
+          </Link>{" "}
+          compares its sectors in detail. Visiting a
           trade show? See{" "}
           <Link
             href="/blogs/airbnb-near-bharat-mandapam-yashobhoomi"

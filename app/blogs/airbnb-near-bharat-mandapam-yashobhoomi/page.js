@@ -332,7 +332,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-8">
-          Dwarka is the best base for Yashobhoomi, and the closer you are to Sector 21 metro the easier the morning. Yashobhoomi Dwarka Sector 25 is the last stop on the Airport Express Line, one stop after Sector 21. The ad:tech organisers put the ride at{" "}
+          Dwarka is the best base for Yashobhoomi, and the closer you are to Sector 21 metro the easier the morning (our guide to an <Link href="/blogs/airbnb-in-dwarka" className="underline">Airbnb in Dwarka</Link> compares its sectors). Yashobhoomi Dwarka Sector 25 is the last stop on the Airport Express Line, one stop after Sector 21. The ad:tech organisers put the ride at{" "}
           <a
             href="https://newdelhi.ad-tech.com/venue-location/"
             target="_blank"
