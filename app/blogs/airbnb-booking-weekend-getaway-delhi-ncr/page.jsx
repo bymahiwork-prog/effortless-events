@@ -137,7 +137,12 @@ export default function BlogPage() {
 
         <p className="mb-8">
           Whether you&apos;re looking for a luxury villa or a spacious farmhouse,
-          Delhi NCR offers endless options for memorable weekend escapes.
+          Delhi NCR offers endless options for memorable weekend escapes. For a
+          longer drive with a spiritual side, our guide on{" "}
+          <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">
+            where to stay in Vrindavan
+          </Link>{" "}
+          compares areas, costs and the dates to avoid.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

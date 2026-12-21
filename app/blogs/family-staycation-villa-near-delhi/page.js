@@ -381,7 +381,12 @@ export default function BlogPage() {
           <Link href="/blogs/airbnb-in-noida-for-family" className="underline">
             Airbnb in Noida for family
           </Link>{" "}
-          compares the Noida and Greater Noida sectors.
+          compares the Noida and Greater Noida sectors. Planning a temple
+          weekend with grandparents instead? See{" "}
+          <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">
+            where to stay in Vrindavan
+          </Link>
+          .
         </p>
 
         {/* =====================================================
