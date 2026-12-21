@@ -581,7 +581,12 @@ export default function BlogPage() {
           predictable: real villas in Gurgaon, Sohna Road, Noida Sector 135
           and Faridabad are booked out, and posts appear promising &quot;one
           last villa for 31st&quot; at a discount if you pay an advance
-          today.
+          today. The same pattern shows up around pilgrimages such as the
+          2027 Haridwar Kumbh; our guide to{" "}
+          <Link href="/blogs/where-to-stay-in-haridwar-for-kumbh" className="underline">
+            where to stay in Haridwar for Kumbh 2027
+          </Link>{" "}
+          covers mela-specific booking checks.
         </p>
 
         <p className="mb-8">
