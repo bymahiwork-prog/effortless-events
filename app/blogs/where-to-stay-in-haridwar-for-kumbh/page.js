@@ -427,7 +427,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-8">
-          A couple travelling for an ordinary bathing date can usually book a well-reviewed room themselves. When the trip involves grandparents, two families or an Amrit Snan weekend, it helps to have someone confirm the walking distance, parking and beds with the owner first. Effortless Events is a Delhi NCR event planning and venue discovery company that helps people book apartments, villas, farmhouses and venues for stays, private celebrations, weddings and corporate events. If you are also planning other trips from Delhi this season, our guide on <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">where to stay in Vrindavan</Link> covers the Braj Holi crowds in March.
+          A couple travelling for an ordinary bathing date can usually book a well-reviewed room themselves. When the trip involves grandparents, two families or an Amrit Snan weekend, it helps to have someone confirm the walking distance, parking and beds with the owner first. Effortless Events is a Delhi NCR event planning and venue discovery company that helps people book apartments, villas, farmhouses and venues for stays, private celebrations, weddings and corporate events. If you are also planning other trips from Delhi this season, our guide on <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">where to stay in Vrindavan</Link> covers the Braj Holi crowds in March, and our guide on <Link href="/blogs/where-to-stay-in-jaipur-for-jlf" className="underline">where to stay in Jaipur for JLF</Link> covers the literature festival that opens the same week as the Kumbh.
         </p>
       </article>
 

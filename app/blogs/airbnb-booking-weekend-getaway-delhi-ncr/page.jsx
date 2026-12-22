@@ -142,7 +142,12 @@ export default function BlogPage() {
           <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">
             where to stay in Vrindavan
           </Link>{" "}
-          compares areas, costs and the dates to avoid.
+          compares areas, costs and the dates to avoid, and if you are heading
+          to the literature festival in January, see{" "}
+          <Link href="/blogs/where-to-stay-in-jaipur-for-jlf" className="underline">
+            where to stay in Jaipur for JLF
+          </Link>
+          .
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
