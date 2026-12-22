@@ -228,7 +228,7 @@ export default function BlogPage() {
         </p>
 
         <p className="mb-8">
-          Those averages include rooms in guesthouses, so a whole flat or villa costs more. If you are comparing Vrindavan with closer escapes, our guide to <Link href="/blogs/airbnb-booking-weekend-getaway-delhi-ncr" className="underline">booking an Airbnb for a weekend getaway from Delhi NCR</Link> covers villas and farmstays within two hours of the city, and if you are planning the bigger pilgrimage this season, see <Link href="/blogs/where-to-stay-in-haridwar-for-kumbh" className="underline">where to stay in Haridwar for Kumbh 2027</Link>.
+          Those averages include rooms in guesthouses, so a whole flat or villa costs more. If you are comparing Vrindavan with closer escapes, our guide to <Link href="/blogs/airbnb-booking-weekend-getaway-delhi-ncr" className="underline">booking an Airbnb for a weekend getaway from Delhi NCR</Link> covers villas and farmstays within two hours of the city, and if you are planning the bigger pilgrimage this season, see <Link href="/blogs/where-to-stay-in-haridwar-for-kumbh" className="underline">where to stay in Haridwar for Kumbh 2027</Link>. Driving on to the Taj Mahal? Our guide on <Link href="/blogs/where-to-stay-in-agra" className="underline">where to stay in Agra</Link> compares its areas.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
