@@ -294,7 +294,7 @@ export default function BlogPage() {
         </h3>
 
         <p className="mb-8">
-          Whole apartments and houses on Airbnb are spread across residential areas such as Ranipur and Bilkeshwar Colony, which Airbnb&apos;s page lists alongside Har Ki Pauri, Kankhal and Prem Nagar. They give families a kitchen and space, but you will need an auto or a long walk on bathing days. Rishikesh, about 25 km away, is Outlook Traveller&apos;s suggested fallback when Haridwar is full; it works best for quieter dates or a trip that combines both towns.
+          Whole apartments and houses on Airbnb are spread across residential areas such as Ranipur and Bilkeshwar Colony, which Airbnb&apos;s page lists alongside Har Ki Pauri, Kankhal and Prem Nagar. They give families a kitchen and space, but you will need an auto or a long walk on bathing days. <Link href="/blogs/where-to-stay-in-rishikesh" className="underline">Rishikesh</Link>, about 25 km away, is Outlook Traveller&apos;s suggested fallback when Haridwar is full; it works best for quieter dates or a trip that combines both towns.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

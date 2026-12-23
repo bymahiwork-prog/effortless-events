@@ -151,7 +151,12 @@ export default function BlogPage() {
           <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">
             where to stay in Jim Corbett
           </Link>{" "}
-          matches each area to its safari gate.
+          matches each area to its safari gate, and for yoga, cafés and the
+          Ganga, see{" "}
+          <Link href="/blogs/where-to-stay-in-rishikesh" className="underline">
+            where to stay in Rishikesh
+          </Link>
+          .
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
