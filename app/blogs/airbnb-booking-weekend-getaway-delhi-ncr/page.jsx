@@ -147,7 +147,11 @@ export default function BlogPage() {
           <Link href="/blogs/where-to-stay-in-jaipur-for-jlf" className="underline">
             where to stay in Jaipur for JLF
           </Link>
-          .
+          . For a wildlife weekend, our guide on{" "}
+          <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">
+            where to stay in Jim Corbett
+          </Link>{" "}
+          matches each area to its safari gate.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

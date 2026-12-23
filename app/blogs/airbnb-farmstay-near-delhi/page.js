@@ -186,7 +186,12 @@ export default function BlogPage() {
           different things around Delhi. This guide explains which areas to
           look at, how to tell a working farm from a pool villa, what winter
           means for heating, fog and bonfires, what a weekend typically costs
-          and what to ask the host before you pay.
+          and what to ask the host before you pay. If you would rather drive
+          five hours for a forest stay, see our guide on{" "}
+          <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">
+            where to stay in Jim Corbett
+          </Link>
+          .
         </p>
 
         <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6 mb-10">
