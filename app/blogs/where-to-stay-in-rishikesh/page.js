@@ -308,7 +308,7 @@ export default function BlogPage() {
         </h2>
 
         <p className="mb-6">
-          Stay in Rishikesh for yoga, cafés, rafting and a slower pace, and in Haridwar if the trip is mainly about Har Ki Pauri or a Kumbh bathing date. The two towns are about 25 km apart. The 2027 Kumbh runs from 14 January to 20 April in Haridwar, and on the big bathing days roads between the towns are diverted and slow. Our guide on <Link href="/blogs/where-to-stay-in-haridwar-for-kumbh" className="underline">where to stay in Haridwar for Kumbh 2027</Link> lists all ten bathing dates.
+          Stay in Rishikesh for yoga, cafés, rafting and a slower pace, and in Haridwar if the trip is mainly about Har Ki Pauri or a Kumbh bathing date. The two towns are about 25 km apart. The 2027 Kumbh runs from 14 January to 20 April in Haridwar, and on the big bathing days roads between the towns are diverted and slow. Our guide on <Link href="/blogs/where-to-stay-in-haridwar-for-kumbh" className="underline">where to stay in Haridwar for Kumbh 2027</Link> lists all ten bathing dates. If you want cooler hills on the same trip, Mussoorie is up the road from Dehradun; see <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link>.
         </p>
 
         <p className="mb-8">
