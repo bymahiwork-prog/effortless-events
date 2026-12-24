@@ -271,7 +271,7 @@ export default function BlogPage() {
         </h3>
 
         <p className="mb-8">
-          Marchula, up the Ramganga valley, has river-view resorts and is closest to the Durga Devi gate, about 26–30 km from Ramnagar, which the <a href="https://corbettonline.uk.gov.in/crbt_DurgadeviZone.aspx" target="_blank" rel="noopener noreferrer" className="underline">official Durga Devi page</a> describes as good for birds, elephants and otters. Kaladhungi, on the Nainital road, suits trips that add the lakes. From either, a Bijrani or Dhikala dawn start means a long drive.
+          Marchula, up the Ramganga valley, has river-view resorts and is closest to the Durga Devi gate, about 26–30 km from Ramnagar, which the <a href="https://corbettonline.uk.gov.in/crbt_DurgadeviZone.aspx" target="_blank" rel="noopener noreferrer" className="underline">official Durga Devi page</a> describes as good for birds, elephants and otters. Kaladhungi, on the Nainital road, suits trips that add the lakes; our guide on <Link href="/blogs/where-to-stay-in-nainital" className="underline">where to stay in Nainital</Link> compares the lake-side bases. From either, a Bijrani or Dhikala dawn start means a long drive.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

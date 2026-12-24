@@ -156,6 +156,10 @@ export default function BlogPage() {
           <Link href="/blogs/where-to-stay-in-rishikesh" className="underline">
             where to stay in Rishikesh
           </Link>
+          . For a lake-and-hills weekend in Kumaon, see{" "}
+          <Link href="/blogs/where-to-stay-in-nainital" className="underline">
+            where to stay in Nainital
+          </Link>
           .
         </p>
 
