@@ -296,7 +296,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Mussoorie pairs well with the Ganga towns below Dehradun: our guide on <Link href="/blogs/where-to-stay-in-rishikesh" className="underline">where to stay in Rishikesh</Link> compares Tapovan, Laxman Jhula and the camps, and if you prefer a lake town, see <Link href="/blogs/where-to-stay-in-nainital" className="underline">where to stay in Nainital</Link>, or for the toy train and Kufri snow, <Link href="/blogs/where-to-stay-in-shimla" className="underline">where to stay in Shimla</Link>.
+          Mussoorie pairs well with the Ganga towns below Dehradun: our guide on <Link href="/blogs/where-to-stay-in-rishikesh" className="underline">where to stay in Rishikesh</Link> compares Tapovan, Laxman Jhula and the camps, and if you prefer a lake town, see <Link href="/blogs/where-to-stay-in-nainital" className="underline">where to stay in Nainital</Link>, or for the toy train and Kufri snow, <Link href="/blogs/where-to-stay-in-shimla" className="underline">where to stay in Shimla</Link>, or for Solang and the Atal Tunnel, <Link href="/blogs/where-to-stay-in-manali" className="underline">where to stay in Manali</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

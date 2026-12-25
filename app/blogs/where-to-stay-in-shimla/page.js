@@ -301,7 +301,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          If you are weighing hill towns, our guides on <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link> and <Link href="/blogs/where-to-stay-in-nainital" className="underline">where to stay in Nainital</Link> compare their areas the same way. Mussoorie is quicker from Delhi via the new Dehradun expressway; Shimla has more stays and the toy train.
+          If you are weighing hill towns, our guides on <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link> and <Link href="/blogs/where-to-stay-in-nainital" className="underline">where to stay in Nainital</Link> compare their areas the same way. Mussoorie is quicker from Delhi via the new Dehradun expressway; Shimla has more stays and the toy train. For deeper snow further north, see <Link href="/blogs/where-to-stay-in-manali" className="underline">where to stay in Manali</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
