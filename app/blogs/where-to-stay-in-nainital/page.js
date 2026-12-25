@@ -295,7 +295,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Nainital pairs well with a safari: if you are adding Jim Corbett, our guide on <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link> matches Ramnagar areas to the safari gates. For a hill town closer to Delhi via the new expressway, compare <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link>.
+          Nainital pairs well with a safari: if you are adding Jim Corbett, our guide on <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link> matches Ramnagar areas to the safari gates. For a hill town closer to Delhi via the new expressway, compare <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link> or <Link href="/blogs/where-to-stay-in-shimla" className="underline">where to stay in Shimla</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
