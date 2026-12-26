@@ -310,7 +310,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          If you are weighing a flat against a hotel room, our comparison of <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel</Link> walks through when each wins by group size; the same logic applies in Jaipur.
+          If you are weighing a flat against a hotel room, our comparison of <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel</Link> walks through when each wins by group size; the same logic applies in Jaipur. If you are carrying on west into the desert, our guide on <Link href="/blogs/where-to-stay-in-jaisalmer" className="underline">where to stay in Jaisalmer</Link> compares the fort, the old city and the Sam and Khuri camps.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

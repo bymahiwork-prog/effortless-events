@@ -314,7 +314,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Not sure whether a flat beats a hotel for your group? Our comparison of <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel</Link> sets out when each wins by group size, and the same logic works in Agra.
+          Not sure whether a flat beats a hotel for your group? Our comparison of <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel</Link> sets out when each wins by group size, and the same logic works in Agra. For a longer heritage trip into Rajasthan, our guide on <Link href="/blogs/where-to-stay-in-jaisalmer" className="underline">where to stay in Jaisalmer</Link> covers fort stays and desert camps.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
