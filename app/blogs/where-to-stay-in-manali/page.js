@@ -298,7 +298,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          If you are weighing hill towns closer to Delhi, our guides on <Link href="/blogs/where-to-stay-in-shimla" className="underline">where to stay in Shimla</Link> and <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link> compare those towns the same way. Both are shorter drives, which matters if you only have a weekend.
+          If you are weighing hill towns closer to Delhi, our guides on <Link href="/blogs/where-to-stay-in-shimla" className="underline">where to stay in Shimla</Link> and <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link> compare those towns the same way. Both are shorter drives, which matters if you only have a weekend. For a calmer café-and-monastery trip in Himachal, see <Link href="/blogs/where-to-stay-in-mcleodganj" className="underline">where to stay in McLeodganj</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
