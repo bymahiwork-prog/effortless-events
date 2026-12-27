@@ -318,7 +318,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Planning a longer Rajasthan loop? Our guide on <Link href="/blogs/where-to-stay-in-jaipur-for-jlf" className="underline">where to stay in Jaipur</Link> compares that city&apos;s areas the same way, and Jaipur and Jodhpur are the usual stopovers on a road trip west from Delhi. For a shorter heritage weekend, our guide on <Link href="/blogs/where-to-stay-in-agra" className="underline">where to stay in Agra</Link> covers the Taj Mahal trip.
+          Planning a longer Rajasthan loop? Our guide on <Link href="/blogs/where-to-stay-in-jaipur-for-jlf" className="underline">where to stay in Jaipur</Link> compares that city&apos;s areas the same way, and Jaipur and Jodhpur are the usual stopovers on a road trip west from Delhi. For a shorter heritage weekend, our guide on <Link href="/blogs/where-to-stay-in-agra" className="underline">where to stay in Agra</Link> covers the Taj Mahal trip, and our guide on <Link href="/blogs/where-to-stay-in-ranthambore" className="underline">where to stay in Ranthambore</Link> covers a tiger safari weekend.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
