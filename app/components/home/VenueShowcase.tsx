@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import VenueImage from "../VenueImage";
 
 type Venue = {
   id: number | string;
@@ -479,14 +480,14 @@ const VenueShowcase = () => {
                         <div className="relative h-64 sm:h-72 overflow-hidden bg-[#21180F]">
 
                           {venueImage ? (
-                            <img
+                            <VenueImage
                               src={venueImage}
                               alt={
                                 venue.product_name ||
                                 "Wedding venue"
                               }
-                              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                              loading="lazy"
+                              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
                             />
                           ) : (
                             <div className="w-full h-full flex items-center justify-center text-white/40 text-sm">

@@ -2,6 +2,15 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Venue photos live on the admin panel as full camera files; allow the
+    // optimizer to resize them (see app/components/VenueImage.jsx).
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "admin.effortlessevents.in",
+        pathname: "/admin/**",
+      },
+    ],
     // Cap generated widths so full-width images never request 3840px files.
     deviceSizes: [640, 750, 828, 1080, 1200, 1600, 1920],
     imageSizes: [32, 64, 128, 256, 384],

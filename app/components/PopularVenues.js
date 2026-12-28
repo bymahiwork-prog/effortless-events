@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import VenueImage from "./VenueImage";
 import { Star, MapPin } from "lucide-react";
 
 const PopularVenues = () => {
@@ -212,15 +213,12 @@ const PopularVenues = () => {
 
                 <div className="relative h-56 overflow-hidden bg-gray-100">
 
-                  <img
+                  <VenueImage
                     src={venueImage}
                     alt={venueName}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
-                    onError={(event) => {
-                      event.currentTarget.src =
-                        "/placeholder-farmhouse.jpg";
-                    }}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    fallbackSrc="/placeholder-farmhouse.jpg"
                   />
 
                   {/* RATING */}

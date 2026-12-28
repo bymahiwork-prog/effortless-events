@@ -7,6 +7,7 @@ import React, {
 } from "react";
 
 import Link from "next/link";
+import VenueImage from "../components/VenueImage";
 
 /*
  * ==========================================
@@ -107,18 +108,15 @@ const VenueCard = ({ venue }) => {
       >
         <div className="relative h-[260px] overflow-hidden bg-neutral-100">
 
-          <img
+          <VenueImage
             src={image}
             alt={
               venue?.product_name ||
               "Venue"
             }
-            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-            loading="lazy"
-            onError={(event) => {
-              event.currentTarget.src =
-                "https://placehold.co/1200x800/e8e2d8/6b6257?text=Image+Not+Available";
-            }}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            fallbackSrc="https://placehold.co/1200x800/e8e2d8/6b6257?text=Image+Not+Available"
           />
 
           {/* Image overlay */}

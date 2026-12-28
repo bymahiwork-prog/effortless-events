@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Share2, Grid, MapPin } from "lucide-react";
+import VenueImage from "./VenueImage";
 
 export default function MarketGallery({ venue }) {
   const [showAllImages, setShowAllImages] = useState(false);
@@ -140,15 +141,12 @@ export default function MarketGallery({ venue }) {
             <div className="lg:col-span-2">
               <div className="relative h-[550px] rounded-xl overflow-hidden bg-gray-100">
 
-                <img
+                <VenueImage
                   src={uniqueImages[0].src}
                   alt={uniqueImages[0].alt}
-                  className="absolute inset-0 w-full h-full object-cover"
-                  loading="eager"
-                  onError={(event) => {
-                    event.currentTarget.style.display =
-                      "none";
-                  }}
+                  sizes="830px"
+                  className="object-cover"
+                  eager
                 />
 
               </div>
@@ -166,15 +164,11 @@ export default function MarketGallery({ venue }) {
                     className="relative h-[265px] rounded-xl overflow-hidden cursor-pointer bg-gray-100"
                   >
 
-                    <img
+                    <VenueImage
                       src={image.src}
                       alt={image.alt}
-                      className="absolute inset-0 w-full h-full object-cover hover:scale-105 transition duration-300"
-                      loading="lazy"
-                      onError={(event) => {
-                        event.currentTarget.style.display =
-                          "none";
-                      }}
+                      sizes="400px"
+                      className="object-cover hover:scale-105 transition duration-300"
                     />
 
                     {/* View All */}
@@ -251,11 +245,11 @@ export default function MarketGallery({ venue }) {
                       key={image.id}
                       className="relative h-80 rounded-xl overflow-hidden bg-gray-800"
                     >
-                      <img
+                      <VenueImage
                         src={image.src}
                         alt={image.alt}
-                        className="absolute inset-0 w-full h-full object-cover hover:scale-105 transition duration-300"
-                        loading="lazy"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 400px"
+                        className="object-cover hover:scale-105 transition duration-300"
                       />
                     </div>
                   ))}

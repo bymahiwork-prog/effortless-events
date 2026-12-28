@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import VenueImage from "../components/VenueImage";
 
 // Listings arrive pre-rendered from the server (see page.js) so search
 // engines see them. If the server could not load them, the page falls
@@ -597,7 +598,7 @@ const Farms = ({ initialVenues = null }) => {
                 {/* IMAGE */}
                 <div className="relative h-64 overflow-hidden bg-[#21180F]">
 
-                  <img
+                  <VenueImage
                     src={
                       venue.image ||
                       "https://placehold.co/1200x800/17110B/C9A34A?text=Farmhouse"
@@ -606,12 +607,9 @@ const Farms = ({ initialVenues = null }) => {
                       venue.product_name ||
                       "Farmhouse"
                     }
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
-                    onError={(e) => {
-                      e.currentTarget.src =
-                        "https://placehold.co/1200x800/17110B/C9A34A?text=Image+Not+Available";
-                    }}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    fallbackSrc="https://placehold.co/1200x800/17110B/C9A34A?text=Image+Not+Available"
                   />
 
                   <div className="absolute inset-0 bg-gradient-to-t from-[#17110B] via-transparent to-transparent opacity-80" />
