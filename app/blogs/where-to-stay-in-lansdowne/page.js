@@ -294,7 +294,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          If you want more cafés and evening walks than Lansdowne offers, our guide on <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link> compares Mall Road, Landour and Dhanaulti, and for a safari weekend on a similar drive, see <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link>.
+          If you want more cafés and evening walks than Lansdowne offers, our guide on <Link href="/blogs/where-to-stay-in-mussoorie" className="underline">where to stay in Mussoorie</Link> compares Mall Road, Landour and Dhanaulti, and for a safari weekend on a similar drive, see <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link>. For a similar small cantonment town on the Himachal side, see <Link href="/blogs/where-to-stay-in-kasauli" className="underline">where to stay in Kasauli</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
