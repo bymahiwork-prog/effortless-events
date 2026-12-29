@@ -292,7 +292,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          If you are choosing between hill towns, our guides on <Link href="/blogs/where-to-stay-in-manali" className="underline">where to stay in Manali</Link> and <Link href="/blogs/where-to-stay-in-shimla" className="underline">where to stay in Shimla</Link> compare those towns the same way. Shimla is a shorter drive from Delhi, and Manali is the bigger snow destination; McLeodganj sits between the two on travel time and is the calmer, café-and-monastery choice.
+          If you are choosing between hill towns, our guides on <Link href="/blogs/where-to-stay-in-manali" className="underline">where to stay in Manali</Link> and <Link href="/blogs/where-to-stay-in-shimla" className="underline">where to stay in Shimla</Link> compare those towns the same way. Shimla is a shorter drive from Delhi, and Manali is the bigger snow destination; McLeodganj sits between the two on travel time and is the calmer, café-and-monastery choice. Coming from Delhi by road or rail, many travellers break the trip in Punjab; our guide on <Link href="/blogs/where-to-stay-in-amritsar" className="underline">where to stay in Amritsar</Link> compares the Golden Temple area, Ranjit Avenue and Mall Road for that first stop.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
