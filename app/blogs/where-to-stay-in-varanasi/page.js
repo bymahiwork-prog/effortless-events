@@ -293,7 +293,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Many Delhi NCR families pair Varanasi with other pilgrim towns; our guides on <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">where to stay in Vrindavan</Link> and <Link href="/blogs/where-to-stay-in-haridwar-for-kumbh" className="underline">where to stay in Haridwar for Kumbh 2027</Link> use the same area-by-area approach. If you are weighing a whole flat against a hotel room for a family, see <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel for a family or group trip</Link>.
+          Many Delhi NCR families pair Varanasi with other pilgrim towns; our guides on <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">where to stay in Vrindavan</Link> and <Link href="/blogs/where-to-stay-in-haridwar-for-kumbh" className="underline">where to stay in Haridwar for Kumbh 2027</Link> use the same area-by-area approach, and if Ayodhya is on the same trip, see <Link href="/blogs/where-to-stay-in-ayodhya" className="underline">where to stay in Ayodhya</Link>. If you are weighing a whole flat against a hotel room for a family, see <Link href="/blogs/airbnb-vs-hotel-delhi" className="underline">Airbnb vs hotel for a family or group trip</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
