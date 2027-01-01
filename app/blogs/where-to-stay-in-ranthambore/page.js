@@ -268,7 +268,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Comparing tiger trips? Our guide on <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link> works the same way, by safari gate, and Corbett is the other big tiger weekend from Delhi NCR. If you are combining Ranthambore with a Jaipur stop, our guide on <Link href="/blogs/where-to-stay-in-jaipur-for-jlf" className="underline">where to stay in Jaipur</Link> compares that city&apos;s areas.
+          Comparing tiger trips? Our guide on <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link> works the same way, by safari gate, and Corbett is the other big tiger weekend from Delhi NCR. If you are combining Ranthambore with a Jaipur stop, our guide on <Link href="/blogs/where-to-stay-in-jaipur-for-jlf" className="underline">where to stay in Jaipur</Link> compares that city&apos;s areas, and our guide on <Link href="/blogs/where-to-stay-in-udaipur" className="underline">where to stay in Udaipur</Link> does the same for the lake city.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
