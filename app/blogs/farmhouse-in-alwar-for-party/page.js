@@ -330,7 +330,12 @@ export default function Page() {
           . For guests, this means quiet nights: no loud music outdoors, no
           fireworks, no drives into the reserve after dark, and children and
           pets kept inside the boundary wall. If you want a safari, book it
-          separately through official channels.
+          separately through official channels; our guide on{" "}
+          <Link href="/blogs/where-to-stay-in-sariska" className="text-black underline font-semibold">
+            where to stay in Sariska
+          </Link>{" "}
+          covers safari timings, the Wednesday closure and which base suits a
+          safari weekend.
         </p>
 
         {/* =====================================================
