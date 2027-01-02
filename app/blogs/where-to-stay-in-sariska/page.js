@@ -282,7 +282,7 @@ export default function BlogPage() {
         />
 
         <p className="mb-8">
-          Comparing tiger weekends? Our guide on <Link href="/blogs/where-to-stay-in-ranthambore" className="underline">where to stay in Ranthambore</Link> covers Rajasthan&apos;s bigger reserve, about three and a half hours from Delhi by Rajdhani, and our guide on <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link> compares stays by safari gate in Uttarakhand. If your group wants a party rather than a safari, our guide to a <Link href="/blogs/farmhouse-in-alwar-for-party" className="underline">farmhouse in Alwar for a party</Link> covers the rules that apply.
+          Comparing tiger weekends? Our guide on <Link href="/blogs/where-to-stay-in-ranthambore" className="underline">where to stay in Ranthambore</Link> covers Rajasthan&apos;s bigger reserve, about three and a half hours from Delhi by Rajdhani, and our guide on <Link href="/blogs/where-to-stay-in-jim-corbett" className="underline">where to stay in Jim Corbett</Link> compares stays by safari gate in Uttarakhand. If your group wants a party rather than a safari, our guide to a <Link href="/blogs/farmhouse-in-alwar-for-party" className="underline">farmhouse in Alwar for a party</Link> covers the rules that apply. For a winter birding weekend instead, see our guide on <Link href="/blogs/where-to-stay-in-bharatpur" className="underline">where to stay in Bharatpur</Link>.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">

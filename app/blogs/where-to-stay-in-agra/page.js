@@ -297,7 +297,7 @@ export default function BlogPage() {
         </ul>
 
         <p className="mb-8">
-          The drive passes Mathura, so a two-stop weekend is easy. Our guide on <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">where to stay in Vrindavan</Link> covers that half of the trip.
+          The drive passes Mathura, so a two-stop weekend is easy. Our guide on <Link href="/blogs/where-to-stay-in-vrindavan" className="underline">where to stay in Vrindavan</Link> covers that half of the trip, and if you are adding Fatehpur Sikri, our guide on <Link href="/blogs/where-to-stay-in-bharatpur" className="underline">where to stay in Bharatpur</Link> covers the bird sanctuary just beyond it.
         </p>
 
         <h2 className="text-black text-3xl font-bold mt-12 mb-6">
